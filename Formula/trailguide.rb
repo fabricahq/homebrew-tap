@@ -12,25 +12,25 @@ class Trailguide < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/fabricahq/trailguide/releases/download/v0.11.0/trailguide_0.11.0_darwin_arm64.tar.gz"
-      sha256 "989253f839502ab3889de218500ed1e20aa82d396808fe0a8fc798dda4a65cc9"
+      url "https://github.com/fabricahq/trailguide/releases/download/v0.11.1/trailguide_0.11.1_darwin_arm64.tar.gz"
+      sha256 "8f9d31e6213a5b42a9ff308bd90d011cf36f531ed066835aa234e997da5e0e0d"
     end
 
     on_intel do
-      url "https://github.com/fabricahq/trailguide/releases/download/v0.11.0/trailguide_0.11.0_darwin_amd64.tar.gz"
-      sha256 "fbc539c0573af6ec0c6d38686c10683382f9f569ea9125c849a18bc8d1d77fd2"
+      url "https://github.com/fabricahq/trailguide/releases/download/v0.11.1/trailguide_0.11.1_darwin_amd64.tar.gz"
+      sha256 "9e1dab41305b53da2d1903e8e512e764547f584f9b33aa73324932700b0b54aa"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/fabricahq/trailguide/releases/download/v0.11.0/trailguide_0.11.0_linux_arm64.tar.gz"
-      sha256 "7c2954fe682a682fe237fd55a04c7fc05acd9b8c5563e7b16744901ac8f890e4"
+      url "https://github.com/fabricahq/trailguide/releases/download/v0.11.1/trailguide_0.11.1_linux_arm64.tar.gz"
+      sha256 "5b24216aa45530383e082638d5c21f5e290f9c9508c1d5da77c3efda8b79ff39"
     end
 
     on_intel do
-      url "https://github.com/fabricahq/trailguide/releases/download/v0.11.0/trailguide_0.11.0_linux_amd64.tar.gz"
-      sha256 "d3e92209dd86ca217457a5546e9bab60462a5da85403aea1954e3f4421dffd95"
+      url "https://github.com/fabricahq/trailguide/releases/download/v0.11.1/trailguide_0.11.1_linux_amd64.tar.gz"
+      sha256 "1ea74c6eeff0c48466f8e65489cc9a96c55f73180c2e5ec0322d694a0e79247d"
     end
   end
 
